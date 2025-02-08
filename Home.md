@@ -18,3 +18,4 @@ Welcome to the WireguardAutoConfinguration wiki!
 
 #### Реализованно:
 * Добавлена проверка аргументов client, ip на валидность;
+* Добавлена реализация параметра comment
